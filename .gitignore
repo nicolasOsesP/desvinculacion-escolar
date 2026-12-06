@@ -1,7 +1,7 @@
 data/
 *.rar
 *.csv
-*.json        # llaves de cuentas de servicio
+*.json
 .env
 __pycache__/
 .ipynb_checkpoints/
