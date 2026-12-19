@@ -17,8 +17,8 @@ Se utilizan tres conjuntos de datos públicos del Ministerio de Educación de Ch
 | Fuente | Registros / volumen de referencia | Descripción |
 |---|---:|---|
 | [Rendimiento 2023](https://datosabiertos.mineduc.cl/wp-content/uploads/2024/09/Rendimiento-2023.rar) | 3.584.330 registros | Información del rendimiento y situación académica final de los estudiantes durante 2023. |
-| [Matrícula por estudiante 2024](https://datosabiertos.mineduc.cl/wp-content/uploads/2024/11/Matricula-por-estudiante-2024.rar) | 3.582.932 registros | Registros de estudiantes matriculados durante el año escolar 2024. |
-| [Directorio de Establecimientos 2023](https://datosabiertos.mineduc.cl/wp-content/uploads/2024/07/Directorio-Oficial-EE-2023-1.rar) | 16.660 establecimientos | Información de establecimientos educacionales, utilizada para complementar y contextualizar los registros. |
+| [Matrícula por estudiante 2024](https://datosabiertos.mineduc.cl/wp-content/uploads/2024/11/Matricula-por-estudiante-2024.rar) | 3.582.943 registros | Registros de estudiantes matriculados durante el año escolar 2024. |
+| [Directorio de Establecimientos 2023](https://datosabiertos.mineduc.cl/wp-content/uploads/2024/07/Directorio-Oficial-EE-2023-1.rar) | 16.659 establecimientos | Información de establecimientos educacionales, utilizada para complementar y contextualizar los registros. |
 
 ### Definición del target
 
@@ -59,7 +59,7 @@ El flujo de procesamiento de datos contempla las siguientes etapas:
 | Ingesta de datos desde MINEDUC | ✅ Completado |
 | Extracción y organización de archivos | ✅ Completado |
 | Almacenamiento en Google Cloud Storage | ✅ Completado |
-| Carga y procesamiento en BigQuery | 🔄 En desarrollo |
-| Análisis exploratorio de datos (EDA) | ⏳ Pendiente |
+| Carga y procesamiento en BigQuery | ✅ En desarrollo |
+| Análisis exploratorio de datos (EDA) | 🔄 Pendiente |
 | Construcción de indicadores y análisis de resultados | ⏳ Pendiente |
 | Dashboard en Power BI | ⏳ Pendiente |
