@@ -1,0 +1,3 @@
+- El alcance de este proyecto abarca solamente educación básica y media regular.
+- Usaremos el archivo .xlsx para comparar los valores obtenidos con SQL contra los datos oficiales entregados por MINEDUC en estos archivos.
+- Los PDF aún falta definirlos en que hacer con ellos.

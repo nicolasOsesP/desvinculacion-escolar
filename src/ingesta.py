@@ -1,26 +1,8 @@
 from fuentes import FUENTES
 from google.cloud import storage
-from dotenv import load_dotenv
+from config import crear_ruta, BUCKET_NAME, PROJECT_ID, CARPETA_RAW
 import requests
-import os
 
-load_dotenv()
-
-FALTANTES = [v for v in ("PROJECT_ID", "BUCKET_NAME", "CARPETA") if not os.getenv(v)]
-if FALTANTES:
-    raise SystemExit(f"Faltan variables en .env: {FALTANTES}")
-
-PROJECT_ID = os.getenv("PROJECT_ID")
-BUCKET_NAME = os.getenv("BUCKET_NAME")
-CARPETA = os.getenv("CARPETA")
-
-
-def crear_ruta(dataset: str, anio: int) -> str:
-    if not dataset or not anio:
-        raise ValueError(f"Argumentos inválidos: dataset={dataset}, anio={anio}")
-        
-    ruta = f"{CARPETA}/{dataset}/{anio}/{dataset}-{anio}.rar"
-    return ruta
 
 def transferir_a_gcs(url: str, ruta: str, cliente):
     bucket = cliente.bucket(BUCKET_NAME)
@@ -42,7 +24,7 @@ if __name__ == "__main__":
     cliente_storage = storage.Client(project=PROJECT_ID)
     
     for (dataset, anio), url in FUENTES.items():
-        ruta = crear_ruta(dataset, anio)
+        ruta = crear_ruta(carpeta=CARPETA_RAW, dataset=dataset, anio=anio, extension="rar")
         print(ruta)
         
         transferir_a_gcs(url, ruta, cliente_storage)
