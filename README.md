@@ -4,7 +4,7 @@ Proyecto de análisis de datos enfocado en estudiar la desvinculación escolar e
 
 ## Contexto
 
-La desvinculación escolar es una problemática relevante para el sistema educativo chileno. Según cifras oficiales del Ministerio de Educación, durante 2024 se registraron **47.509 estudiantes desvinculados**, equivalente a una tasa de incidencia del **1,57%**.
+La desvinculación escolar es una problemática relevante para el sistema educativo chileno. Según cifras oficiales del Ministerio de Educación, **47.509** estudiantes matriculados en 2023 no continuaron en 2024 (tasa de **1,57%**). Esta es la cohorte que analiza este proyecto.
 
 A partir de esta problemática, el proyecto busca identificar estudiantes que no continúan matriculados de un año a otro, utilizando datos históricos para construir indicadores y explorar patrones que permitan comprender mejor el fenómeno.
 
@@ -17,12 +17,12 @@ Se utilizan tres conjuntos de datos públicos del Ministerio de Educación de Ch
 | Fuente | Registros / volumen de referencia | Descripción |
 |---|---:|---|
 | [Rendimiento 2023](https://datosabiertos.mineduc.cl/wp-content/uploads/2024/09/Rendimiento-2023.rar) | 3.584.330 registros | Información del rendimiento y situación académica final de los estudiantes durante 2023. |
-| [Matrícula por estudiante 2024](https://datosabiertos.mineduc.cl/wp-content/uploads/2024/11/Matricula-por-estudiante-2024.rar) | 3.582.932 estudiantes | Registros de estudiantes matriculados durante el año escolar 2024. |
-| [Directorio de Establecimientos 2023](https://datosabiertos.mineduc.cl/wp-content/uploads/2024/07/Directorio-Oficial-EE-2023-1.rar) | Más de 11.000 establecimientos (referencia aproximada) | Información de establecimientos educacionales, utilizada para complementar y contextualizar los registros. |
+| [Matrícula por estudiante 2024](https://datosabiertos.mineduc.cl/wp-content/uploads/2024/11/Matricula-por-estudiante-2024.rar) | 3.582.932 registros | Registros de estudiantes matriculados durante el año escolar 2024. |
+| [Directorio de Establecimientos 2023](https://datosabiertos.mineduc.cl/wp-content/uploads/2024/07/Directorio-Oficial-EE-2023-1.rar) | 16.660 establecimientos | Información de establecimientos educacionales, utilizada para complementar y contextualizar los registros. |
 
 ### Definición del target
 
-Se considera como estudiante potencialmente desvinculado a quien cumple las siguientes condiciones:
+Se considera como estudiante potencialmente desvinculado a estudiantes que estén en educación básica y media regular y quienes cumplen las siguientes condiciones:
 
 - Registra información en la base de Rendimiento 2023.
 - No presenta un registro de matrícula en la base de Matrícula 2024.
