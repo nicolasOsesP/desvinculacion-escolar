@@ -59,7 +59,7 @@ El flujo de procesamiento de datos contempla las siguientes etapas:
 | Ingesta de datos desde MINEDUC | ✅ Completado |
 | Extracción y organización de archivos | ✅ Completado |
 | Almacenamiento en Google Cloud Storage | ✅ Completado |
-| Carga y procesamiento en BigQuery | ✅ En desarrollo |
-| Análisis exploratorio de datos (EDA) | 🔄 Pendiente |
+| Carga y procesamiento en BigQuery | ✅ Completado |
+| Análisis exploratorio de datos (EDA) | 🔄 En desarrollo |
 | Construcción de indicadores y análisis de resultados | ⏳ Pendiente |
 | Dashboard en Power BI | ⏳ Pendiente |
